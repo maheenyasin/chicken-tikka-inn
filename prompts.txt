@@ -1,0 +1,60 @@
+PROMPTS USED FOR AI CONTENT GENERATION (Lab 13)
+Tool: Claude (Anthropic)
+Project: Chicken Tikka Inn, a Restaurant Menu & Information Portal
+
+------------------------------------------------------------
+PROMPT 1: Brand identity
+------------------------------------------------------------
+Act as a branding consultant. I am building a website for a fictional
+charcoal-grill restaurant. Suggest 5 restaurant names, a one-line tagline for
+each, and a brand voice description (3 adjectives). Keep names short and easy
+to spell.
+Result: Chose the restaurant name. Voice: warm, direct, unfussy.
+
+------------------------------------------------------------
+PROMPT 2: Headings and body content
+------------------------------------------------------------
+Write a homepage hero headline (under 12 words) and a 2-sentence subheading
+for the restaurant. Then write a 60-word "Our story" section in plain, friendly
+language. Avoid cliches like "culinary journey".
+Result: Used the headline and adapted the story into the About section.
+
+------------------------------------------------------------
+PROMPT 3: Product (dish) descriptions
+------------------------------------------------------------
+Write menu descriptions of at most 12 words each for these dishes: chicken
+seekh kebab, malai boti, mutton karahi, daal makhni, butter naan, garlic roti,
+kheer, gulab jamun. Mention the main ingredients and one cooking detail.
+Result: Used with small edits in the menu list.
+
+------------------------------------------------------------
+PROMPT 4: Contact information and details
+------------------------------------------------------------
+Create placeholder contact details for a fictional restaurant: a street
+address, opening hours for Monday to Sunday, an example email on an
+".example" domain and a placeholder phone number. Make clear they are fake.
+Result: Used in the Visit section.
+
+------------------------------------------------------------
+PROMPT 5: Form messages
+------------------------------------------------------------
+Write clear validation error messages for a booking form with name, email and
+number of guests (1-12). Each message must say what is wrong and how to fix it,
+in under 12 words.
+Result: Used in script.js.
+
+------------------------------------------------------------
+PROMPT 6: Code generation
+------------------------------------------------------------
+Write semantic HTML5, CSS and JavaScript for a single-page restaurant site with
+a header and nav, 3+ sections, a menu category filter and a booking form with
+validation. Use external, internal and inline CSS (one example each).
+Result: Reviewed, tested in the browser and adjusted.
+
+------------------------------------------------------------
+PROMPT ENGINEERING NOTES
+------------------------------------------------------------
+- Giving a role ("Act as a branding consultant") improved the tone.
+- Word limits made the content short enough for the layout.
+- Stating what to avoid (cliches) removed generic phrases.
+- Asking for placeholders to be clearly fake avoided invented real contacts.
