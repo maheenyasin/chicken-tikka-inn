@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tandoor Lane: charcoal-grilled kebabs, slow-cooked curries and fresh naan. View the menu, opening hours and book a table.">
+  <title>chicken tikka inn | Grill & Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
+
+ 
+  <link rel="icon" href="C:\Users\DELL\Downloads\files\favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+
+ 
+  <style>
+    .hours-card {
+      border: 2px solid #14403A;
+      background-color: #ffffff;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+      border-radius: 6px;
+    }
+    .hours-card h3 { margin-top: 0; }
+    .hours-card table { width: 100%; border-collapse: collapse; }
+    .hours-card td { padding: 0.35rem 0; border-bottom: 1px dashed #b9c4be; }
+    .hours-card td:last-child { text-align: right; font-weight: 600; }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="#top">chicken tikka inn</a>
+    <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#menu">Our menu</a>
+      <a href="#visit">Visit</a>
+      <a href="#contact">Book a table</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Cooked over charcoal. Served while it's still sizzling.</h1>
+        <p>Seekh kebabs, slow-simmered karahi and naan pulled straight from the tandoor, six days a week.</p>
+        <a class="button" href="#contact">Book a table</a>
+      </div>
+      <img class="hero-img" src="C:\Users\DELL\Downloads\files\hero.svg" alt="Illustration of a clay tandoor oven with flames, skewers and fresh naan" width="480" height="400">
+    </section>
+
+    <section id="about" class="section">
+      <h2>Our story</h2>
+      <img class="about-img" src="C:\Users\DELL\Downloads\files\spices.svg" alt="Bowls of chilli, turmeric and ground spices on a counter" width="560" height="300">
+      <p>Tandoor Lane started as a single clay oven behind a family kitchen. Today we still light the coals at 10 a.m. every morning, grind our own spices weekly and marinate overnight. Nothing is pre-cooked, and nothing waits under a heat lamp.</p>
+      <!-- Inline CSS: styling a single element directly -->
+      <p style="color: #B4322A; font-weight: 600; font-style: italic; border-left: 4px solid #F2B632; padding-left: 1rem;">
+        Our rule: if the naan isn't puffed and blistered, it doesn't leave the kitchen.
+      </p>
+    </section>
+
+    <section id="menu" class="section section-tint">
+      <h2>Our menu</h2>
+      <div class="filters" role="group" aria-label="Filter menu by category">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="grill">From the grill</button>
+        <button class="filter" data-filter="curry">Curries</button>
+        <button class="filter" data-filter="bread">Breads</button>
+        <button class="filter" data-filter="sweet">Sweets</button>
+      </div>
+
+      <ul class="menu-list" id="menuList">
+        <li class="dish" data-category="grill"><img class="dish-img" src="C:\Users\DELL\Downloads\files\seekh-kebab.svg" alt="Plate of chicken seekh kebabs on skewers with mint chutney" width="96" height="96" loading="lazy"><div class="dish-info"><h3>Chicken seekh kebab</h3><p>Minced chicken, green chilli, coriander. Served with mint chutney.</p></div><span class="price">Rs. 850</span></li>
+        <li class="dish" data-category="grill"><img class="dish-img" src="C:\Users\DELL\Downloads\files\malai-boti.svg" alt="Plate of grilled malai boti chicken pieces" width="96" height="96" loading="lazy"><div class="dish-info"><h3>Malai boti</h3><p>Cream-marinated chicken pieces, grilled until lightly charred.</p></div><span class="price">Rs. 950</span></li>
+        <li class="dish" data-category="curry"><img class="dish-img" src="C:\Users\DELL\Downloads\files\mutton-karahi.svg" alt="Wok of mutton karahi with tomato gravy and coriander" width="96" height="96" loading="lazy"><div class="dish-info"><h3>Mutton karahi</h3><p>Tomato, ginger and black pepper, cooked in a wok. Serves two.</p></div><span class="price">Rs. 2,400</span></li>
+        <li class="dish" data-category="curry"><img class="dish-img" src="C:\Users\DELL\Downloads\files\daal-makhni.svg" alt="Bowl of creamy black lentil daal makhni" width="96" height="96" loading="lazy"><div class="dish-info"><h3>Daal makhni</h3><p>Black lentils simmered overnight with butter and cream.</p></div><span class="price">Rs. 700</span></li>
+        <li class="dish" data-category="bread"><img class="dish-img" src="C:\Users\DELL\Downloads\files\butter-naan.svg" alt="Blistered butter naan bread" width="96" height="96" loading="lazy"><div class="dish-info"><h3>Butter naan</h3><p>Soft, blistered, brushed with butter.</p></div><span class="price">Rs. 90</span></li>
+        <li class="dish" data-category="bread"><img class="dish-img" src="C:\Users\DELL\Downloads\files\garlic-roti.svg" alt="Round tandoori roti topped with garlic" width="96" height="96" loading="lazy"><div class="dish-info"><h3>Garlic roti</h3><p>Whole-wheat tandoori roti with roasted garlic.</p></div><span class="price">Rs. 70</span></li>
+        <li class="dish" data-category="sweet"><img class="dish-img" src="C:\Users\DELL\Downloads\files\kheer.svg" alt="Bowl of kheer rice pudding with pistachio" width="96" height="96" loading="lazy"><div class="dish-info"><h3>Kheer</h3><p>Rice pudding with cardamom and pistachio, served chilled.</p></div><span class="price">Rs. 400</span></li>
+        <li class="dish" data-category="sweet"><img class="dish-img" src="C:\Users\DELL\Downloads\files\gulab-jamun.svg" alt="Bowl of gulab jamun in rose syrup" width="96" height="96" loading="lazy"><div class="dish-info"><h3>Gulab jamun</h3><p>Two warm milk dumplings in rose syrup.</p></div><span class="price">Rs. 350</span></li>
+      </ul>
+      <p id="emptyMsg" class="note" hidden>No dishes in this category yet.</p>
+    </section>
+
+    <section id="visit" class="section">
+      <h2>Visit us</h2>
+      <div class="hours-card">
+        <h3>Opening hours</h3>
+        <table>
+          <tr><td>Monday to Thursday</td><td>12 pm – 11 pm</td></tr>
+          <tr><td>Friday and Saturday</td><td>12 pm – 12 am</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <address>
+        12 Charcoal Street, Old Market Road<br>
+        Phone: <a href="tel:+920000000000">+92 000 0000000</a><br>
+        Email: <a href="mailto:hello@tandoorlane.example">hello@tandoorlane.example</a>
+      </address>
+    </section>
+
+    <section id="contact" class="section section-tint">
+      <h2>Book a table</h2>
+      <form id="bookingForm" class="booking" novalidate>
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" autocomplete="name">
+        <p class="error" id="nameError" role="alert"></p>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email">
+        <p class="error" id="emailError" role="alert"></p>
+
+        <label for="guests">Number of guests (1–12)</label>
+        <input type="number" id="guests" name="guests" min="1" max="12">
+        <p class="error" id="guestsError" role="alert"></p>
+
+        <label for="message">Special requests (optional)</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit" class="button">Request booking</button>
+        <p id="formSuccess" class="success" role="status" hidden></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Tandoor Lane. A fictional restaurant created for a university web project.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
